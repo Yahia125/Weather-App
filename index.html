@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2224%22 cy=%2224%22 r=%2210%22 fill=%22%23FFD700%22/><g stroke=%22%23FFD700%22 stroke-width=%223%22 stroke-linecap=%22round%22><line x1=%2224%22 y1=%228%22 x2=%2224%22 y2=%2211%22/><line x1=%2224%22 y1=%2237%22 x2=%2224%22 y2=%2240%22/><line x1=%228%22 y1=%2224%22 x2=%2211%22 y2=%2224%22/><line x1=%2212.7%22 y1=%2212.7%22 x2=%2214.8%22 y2=%2214.8%22/><line x1=%2212.7%22 y1=%2235.3%22 x2=%2214.8%22 y2=%2233.2%22/></g><path d=%22M 20 44 A 10 10 0 0 1 36 36 A 12 12 0 0 1 56 42 A 8 8 0 0 1 52 56 L 20 56 A 8 8 0 0 1 20 44 Z%22 fill=%22%23E0F7FA%22 stroke=%22%23B2EBF2%22 stroke-width=%222%22/></svg>">
+
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Weather App 🌤️</h1>
+
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name">
+
+            <button onclick="search()" id="search-btn">
+                Search
+            </button>
+        </div>
+
+
+        <div class="weather">
+
+            <h2 id="city">
+                Algiers
+            </h2>
+
+            <div id="icon" class="icon">
+                ☀️
+            </div>
+
+            <h3 id="temperature">
+                28°C
+            </h3>
+
+            <p id="description">
+                Clear sky
+            </p>
+
+
+            <div class="details">
+
+                <div>
+                    <span>Humidity</span>
+                    <p id="humidity">
+                        45%
+                    </p>
+                </div>
+
+
+                <div>
+                    <span>Wind</span>
+                    <p id="wind">
+                        15 km/h
+                    </p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
